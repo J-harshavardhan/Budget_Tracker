@@ -58,4 +58,3 @@ Remaining : $380.00
 📊 Budget Usage: |█████---------------| 24.0%
 
 
-Sample Output
